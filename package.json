@@ -1,0 +1,9 @@
+{
+  "name": "nawa-hallandale-beach-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NAWA — Hallandale Beach FL — kosher Japanese izakaya opening Dec 1 2026 (template v2)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
